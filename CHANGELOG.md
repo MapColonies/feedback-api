@@ -2,6 +2,13 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+## [1.2.0](https://github.com/MapColonies/feedback-api/compare/v1.1.0...v1.2.0) (2026-12-15)
+
+
+### Features
+
+* add tracing ([#37](https://github.com/MapColonies/feedback-api/issues/37)) ([39ebf32](https://github.com/MapColonies/feedback-api/commit/39ebf32040822bf8d32759c023343718a2d6b506))
+
 ## [1.1.0](https://github.com/MapColonies/feedback-api/compare/v1.0.0...v1.1.0) (2026-07-12)
 
 
